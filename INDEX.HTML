@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dinner Decider!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body class="bg-light">
+
+    <div class="container mt-5">
+        <div class="card shadow-lg text-center border-0">
+            <div class="card-header bg-warning text-dark">
+                <h1 class="fw-bold">Dinner Decider!</h1>
+            </div>
+            
+            <div class="card-body p-5">
+                <p class="lead">Can't agree on where to eat? Add your options below.</p>
+
+                <div class="row justify-content-center">
+                    <div class="col-md-8">
+                        <input type="text" id="foodInput" class="form-control form-control-lg mb-3" placeholder="e.g. Taco Bell, Sushi, Pizza...">
+                    </div>
+                </div>
+
+                <div class="d-grid gap-2 col-md-6 mx-auto">
+                    <button id="addBtn" class="btn btn-warning text-dark btn-lg fw-bold">Add to Menu</button>
+                    <button id="decideBtn" class="btn btn-danger btn-lg mt-2">Feed Me!</button>
+                </div>
+
+                <div class="mt-5 p-4 bg-dark rounded text-white">
+                    <h3>Tonight we are eating:</h3>
+                    <h1 id="resultDisplay" class="text-warning display-3 fw-bold">...</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script type="module" src="./SCRIPTS/APP.JS"></script>
+  </body>
+</html>
